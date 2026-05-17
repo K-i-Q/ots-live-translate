@@ -1,0 +1,22 @@
+{
+  "manifest_version": 3,
+  "name": "OTS Live Translate",
+  "description": "Local MVP overlay for translating YouTube tab audio.",
+  "version": "0.1.0",
+  "action": {
+    "default_title": "OTS Live Translate"
+  },
+  "permissions": ["activeTab", "tabCapture", "scripting", "storage", "offscreen"],
+  "host_permissions": ["http://localhost/*", "http://127.0.0.1/*", "https://www.youtube.com/*", "https://youtube.com/*"],
+  "background": {
+    "service_worker": "assets/background.js",
+    "type": "module"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://www.youtube.com/*", "https://youtube.com/*"],
+      "js": ["assets/content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}

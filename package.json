@@ -1,0 +1,27 @@
+{
+  "name": "ots-live-translate",
+  "version": "0.1.0",
+  "description": "Local-only MVP for translating YouTube tab audio in near realtime.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/K-i-Q/ots-live-translate.git"
+  },
+  "bugs": {
+    "url": "https://github.com/K-i-Q/ots-live-translate/issues"
+  },
+  "homepage": "https://github.com/K-i-Q/ots-live-translate#readme",
+  "type": "module",
+  "packageManager": "pnpm@9.15.4",
+  "scripts": {
+    "dev:api": "pnpm --filter @ots-live-translate/api dev",
+    "dev:extension": "pnpm --filter @ots-live-translate/extension dev",
+    "build": "pnpm -r --if-present build",
+    "typecheck": "pnpm -r --if-present typecheck",
+    "test": "pnpm -r --if-present test"
+  },
+  "devDependencies": {
+    "typescript": "^5.8.3",
+    "vitest": "^3.2.4"
+  }
+}

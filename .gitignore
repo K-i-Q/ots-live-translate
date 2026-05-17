@@ -1,0 +1,14 @@
+.DS_Store
+.env
+.env.*
+!.env.example
+node_modules/
+dist/
+out/
+coverage/
+.vite/
+*.log
+*.tsbuildinfo
+
+apps/*/dist/
+packages/*/dist/
